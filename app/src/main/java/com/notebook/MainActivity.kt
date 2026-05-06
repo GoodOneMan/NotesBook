@@ -34,8 +34,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import com.notebook.navigation.BookNavigation
-import com.notebook.navigation.BookNavigationHost
+import com.notebook.ui.component.ScaffoldLayout
 import com.notebook.ui.theme.NotesBookTheme
 
 class MainActivity : ComponentActivity() {
@@ -46,49 +45,13 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             NotesBookTheme {
-                var presses by remember { mutableIntStateOf(0) }
-
-                Scaffold(
-                    topBar = {
-                        TopAppBar(
-                            colors = topAppBarColors(
-                                containerColor = MaterialTheme.colorScheme.primaryContainer,
-                                titleContentColor = MaterialTheme.colorScheme.primary,
-                            ),
-                            title = {
-                                Text("Top app bar")
-                            }
-                        )
-                    },
-                    bottomBar = {
-                        BottomAppBar(
-                            containerColor = MaterialTheme.colorScheme.primaryContainer,
-                            contentColor = MaterialTheme.colorScheme.primary,
-                        ) {
-                            Text(
-                                modifier = Modifier.fillMaxWidth(),
-                                textAlign = TextAlign.Center,
-                                text = "Bottom app bar ${presses}",
-                            )
-                        }
-                    },
-                    floatingActionButton = {
-                        FloatingActionButton(onClick = { presses++ }) {
-                            Icon(Icons.Default.Add, contentDescription = "Add")
-                        }
-                    }
-                ) { innerPadding ->
-                    Column(
-                        modifier = Modifier.padding(innerPadding),
-                        verticalArrangement = Arrangement.spacedBy(16.dp),
-                    ) {
-                        BookNavigationHost()
-                    }
-                }
+                ScaffoldLayout()
             }
         }
     }
 }
+
+
 
 @Preview(showBackground = true)
 @Composable
