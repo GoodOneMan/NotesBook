@@ -1,13 +1,9 @@
-package com.notebook.navigation
+package com.notebook.presentation.navigation
 
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.List
 import androidx.compose.material.icons.filled.Add
-import androidx.compose.material.icons.filled.Album
 import androidx.compose.material.icons.filled.Home
-import androidx.compose.material.icons.filled.List
-import androidx.compose.material.icons.filled.MusicNote
-import androidx.compose.material.icons.filled.PlaylistAddCircle
 import androidx.compose.material.icons.filled.School
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
@@ -15,10 +11,10 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
-import com.notebook.screens.AddScreen
-import com.notebook.screens.MainScreen
-import com.notebook.screens.RecordScreen
-import com.notebook.screens.StartScreen
+import com.notebook.presentation.screens.AddScreen
+import com.notebook.presentation.screens.MainScreen
+import com.notebook.presentation.screens.RecordScreen
+import com.notebook.presentation.screens.StartScreen
 
 
 enum class Destination(

@@ -1,4 +1,4 @@
-package com.notebook.ui.theme
+package com.notebook.presentation.theme
 
 import androidx.compose.ui.graphics.Color
 

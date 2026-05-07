@@ -1,12 +1,11 @@
-package com.notebook.screens
+package com.notebook.presentation.screens
 
 import androidx.compose.foundation.layout.Column
 import androidx.compose.material3.Button
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.navigation.NavController
-import androidx.navigation.NavHostController
-import com.notebook.navigation.Destination
+import com.notebook.presentation.navigation.Destination
 
 @Composable
 fun StartScreen(navController : NavController) {
